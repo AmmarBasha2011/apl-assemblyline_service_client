@@ -1,0 +1,20 @@
+{
+  "name": "assemblyline_service_client",
+  "package": "assemblyline-service-client",
+  "version": "1.0.0",
+  "title": "مكتبة assemblyline_service_client للغة APL",
+  "description": "مكتبة assemblyline_service_client للغة APL. كلمات عربية للغة APL تلف حزمة assemblyline_service_client.",
+  "entry": "assemblyline_service_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "assemblyline-service-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "assemblyline_service_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-assemblyline_service_client"
+}
